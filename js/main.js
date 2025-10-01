@@ -6,6 +6,7 @@ class TodoItemFormatter {
 
   formatDueDate(dueDate) {
     return dueDate || "No due date";
+    
   }
 
   formatStatus(completed) {
